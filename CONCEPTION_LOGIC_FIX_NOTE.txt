@@ -1,0 +1,4 @@
+v4 conception repair:
+- Rebuilt AI/conception event extraction directly from female reproduction parities.
+- Supports both explicit Conceived result and conceptionDate-based matching.
+- Month-wise, quarter-wise, bull-wise, nth-AI, and annual conception summaries now all read from the same normalized event stream.
